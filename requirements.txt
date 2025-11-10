@@ -1,0 +1,4 @@
+streamlit>=1.18
+requests>=2.28
+# Optional (used if you have Ollama Python package installed)
+ollama>=0.1
